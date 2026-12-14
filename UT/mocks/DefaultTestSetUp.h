@@ -13,6 +13,7 @@ public:
     void SetUp() override;
 
 private:
+    int32_t sem = 0xdeadbeef;
     SemaphoreHandle_t semHandle;
 };
 

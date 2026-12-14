@@ -13,10 +13,8 @@ using namespace mw::messages;
 using namespace mocks;
 
 class ScreenTextController_tests : public DefaultTestSetUp {
-protected:
+public:
     ~ScreenTextController_tests() = default;
-
-    SemaphoreHandle_t semHandle;
 };
 
 TEST_F(ScreenTextController_tests, listen_receive_screen_text_msg) {

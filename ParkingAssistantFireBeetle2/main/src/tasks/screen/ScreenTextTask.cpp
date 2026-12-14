@@ -2,8 +2,6 @@
 
 #include "src/tasks/screen/ScreenTextTask.h"
 #include "src/tasks/screen/ScreenTextController.h"
-#include "src/components/ScreenText.h"
-#include "src/messages/AnyMessage.h"
 #include "src/helpers/SerialLogger.h"
 
 namespace mw { namespace tasks {

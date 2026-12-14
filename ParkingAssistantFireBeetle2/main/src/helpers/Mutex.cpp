@@ -3,10 +3,13 @@
 namespace mw { namespace helpers {
 
 Mutex::Mutex()
-    : mutex{xSemaphoreCreateMutex()}
+    : mutex{nullptr}
 {}
 
 void Mutex::lock() {
+    if (mutex == nullptr) {
+        mutex = xSemaphoreCreateMutex();
+    }
     if (mutex != nullptr) {
         xSemaphoreTake(mutex, portMAX_DELAY);
     }

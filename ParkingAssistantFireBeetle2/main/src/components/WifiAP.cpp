@@ -5,12 +5,10 @@ namespace mw { namespace components {
 
 WifiAP::WifiAP(const int16_t port)
     : socket{port}
-{
-    WiFi.softAP(SSID, PASSW);
-}
+{}
 
 bool WifiAP::open() {
-    return socket.openConn();
+    return WiFi.softAP(SSID, PASSW) && socket.openConn();
 }
 
 bool WifiAP::accept() {

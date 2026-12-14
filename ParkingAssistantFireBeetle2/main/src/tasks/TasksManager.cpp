@@ -2,7 +2,6 @@
 #include "src/tasks/TaskNameDef.h"
 #include "src/helpers/SerialLogger.h"
 
-
 namespace mw { namespace tasks {
 
 using namespace mw::helpers;
