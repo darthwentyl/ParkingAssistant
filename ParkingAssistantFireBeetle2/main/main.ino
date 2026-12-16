@@ -1,7 +1,7 @@
 #include "src/tasks/TaskCreator.h"
 #include "src/tasks/TasksManager.h"
-#include "src/tasks/ScreenTextTask.h"
-#include "src/tasks/CameraTask.h"
+#include "src/tasks/screen/ScreenTextTask.h"
+#include "src/tasks/camera/CameraTask.h"
 #include "src/tasks/TaskNameDef.h"
 #include "src/messages/AnyMessage.h"
 #include "src/helpers/SerialLogger.h"
@@ -35,7 +35,7 @@ void loop() {
     snprintf(text, sizeof(text), "C: %zu", ++counter);
     msg.screenText.setText(text);
 
-    const QueueHandle_t screenAddr = tasksManager.getAddress(SCREEN_TEXT_TASK_NAME);
+    const QueueHandle_t screenAddr = tasksManager.getAddress(ETaskId::SCREEN_TEXT);
     if (screenAddr != nullptr) {
         xQueueSend(
             screenAddr,
