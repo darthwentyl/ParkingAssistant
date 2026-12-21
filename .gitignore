@@ -1,3 +1,6 @@
 WiFiCredential.h
 build*
 .vscode
+DebugTool/parking_assistant_debug/target
+DebugTool/parking_assistant_debug/Cargo.lock
+DebugTool/parking_assistant_debug/.qmlls.ini
